@@ -1,4 +1,4 @@
-# The optional tag
+## Introduction
 When using Shoot, your presenters load data as needed by each individual template. This is a process that might fail for
 various reasons. An external resource – such as a database or API – might be down or slow to respond, resulting in a
 runtime exception.
